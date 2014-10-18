@@ -9,6 +9,9 @@ Getting Started
 Class Documentation
 * [Uproot](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
 * [Uproot.Filter](https://github.com/Invoke-IR/Uproot/wiki/Uproot.Filter)
+* [Uproot.Consumer](https://github.com/Invoke-IR/Uproot/wiki/Uproot.Consumer)
+* [Uproot.LogFileEventConsumer](https://github.com/Invoke-IR/Uproot/wiki/Uproot.LogFileEventConsumer)
+* [Uproot.Subscription](https://github.com/Invoke-IR/Uproot/wiki/Uproot.Subscription)
 
 PowerShell Module
 
