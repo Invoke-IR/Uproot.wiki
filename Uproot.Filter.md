@@ -9,7 +9,9 @@ What it does
 **Assembly:** Uproot (in Uproot.dll)
 
 ### Syntax
-|| test ||
+| test | test |
+|------|------|
+| test | blah | 
 
 ### Constructors
 
