@@ -14,12 +14,12 @@ What it does
 ### Constructors
 |      | Name | Description |
 |------|------|-------------|
-|  | Filter | Initializes a blank instance of the Filter Class |
-|  | Filter(String, String) |  |
-|  | Filter(String, String, String) |  | 
-|  | Filter(String, String, String, String) |  | 
-|  | Filter(String, String, String, String, String) |  | 
-|  | Filter(String, String, String, String, String, String) |  | 
+|  | `Filter` | `Initializes a blank instance of the Filter Class` |
+|  | `Filter(String, String)` |  |
+|  | `Filter(String, String, String)` |  | 
+|  | `Filter(String, String, String, String)` |  | 
+|  | `Filter(String, String, String, String, String)` |  | 
+|  | `Filter(String, String, String, String, String, String)` |  | 
 
 ### Properties
 |      | Name | Description |
