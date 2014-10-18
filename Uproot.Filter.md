@@ -9,12 +9,12 @@ What it does
 **Assembly:** Uproot (in Uproot.dll)
 
 ### Syntax
-| test | test |
-|------|------|
-| test | blah | 
+
 
 ### Constructors
-
+|      | Name | Description |
+|------|------|-------------|
+|      | Filter | Initializes a blank instance of the Filter Class |
 
 ### Properties
 
