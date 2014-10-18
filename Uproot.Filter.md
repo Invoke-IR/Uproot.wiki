@@ -1,8 +1,9 @@
-## Filter Class
+# Filter Class
 
 What it does
 
-# Inheritance History
+### Inheritance History
 
 **Namespace:** Uproot
+
 **Assembly:** Uproot (in Uproot.dll)
