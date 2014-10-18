@@ -6,6 +6,10 @@ Getting Started
 * [Removal](https://github.com/Invoke-IR/Uproot/wiki/Removal)
 * [FAQ](https://github.com/Invoke-IR/Uproot/wiki/FAQ)
 
+Class Documentation
+* [Uproot](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
+* [Uproot.Filter](https://github.com/Invoke-IR/Uproot/wiki/Uproot.Filter)
+
 PowerShell Module
 
 * [WMI Event Subscriptions](https://github.com/Invoke-IR/Uproot/wiki/WMI-Event-Subscriptions)
