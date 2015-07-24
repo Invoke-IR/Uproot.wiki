@@ -17,7 +17,8 @@ PowerShell Module
 
 * [WMI Event Subscriptions](https://github.com/Invoke-IR/Uproot/wiki/WMI-Event-Subscriptions)
 * [Cmdlets/Scripts](https://github.com/Invoke-IR/Uproot/wiki/Cmdlets-Scripts)
-* [Signatures](https://github.com/Invoke-IR/Uproot/wiki/Signatures)
+* [Filters](https://github.com/Invoke-IR/Uproot/wiki/Filters)
+* [Consumers](https://github.com/Invoke-IR/Uproot/wiki/Consumers)
 
 Uproot Server/Controller
 
