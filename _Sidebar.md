@@ -6,9 +6,9 @@ Getting Started
 * [FAQ](https://github.com/Invoke-IR/Uproot/wiki/FAQ)
 
 Permanent WMI Event Subscription Overview
-* [Event Filters (__EventFilter Class)](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
-* [Event Consumers (__EventConsumer Class)](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
-* [Event Bindings (__FilterToConsumerBinding Class)](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
+* [Event Filters](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
+* [Event Consumers](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
+* [Event Bindings](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
 
 Class Documentation
 * [Uproot](https://github.com/Invoke-IR/Uproot/wiki/Uproot)
