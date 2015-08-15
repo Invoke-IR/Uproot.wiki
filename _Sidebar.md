@@ -1,7 +1,6 @@
 [Home](https://github.com/Invoke-IR/Uproot/wiki)
 
 Getting Started
-* [Directory Structure](https://github.com/Invoke-IR/Uproot/wiki/Directory-Structure)
 * [Installation](https://github.com/Invoke-IR/Uproot/wiki/Installation)
 * [Removal](https://github.com/Invoke-IR/Uproot/wiki/Removal)
 * [FAQ](https://github.com/Invoke-IR/Uproot/wiki/FAQ)
